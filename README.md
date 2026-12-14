@@ -18,3 +18,6 @@ mkdir -p out && MAKEFUN_OUTPUT_DIR=out python3 main.py
 
 Catatan: repo ini arsip entri make.fun.
 Catatan tambahan: dokumentasi diperbarui.
+
+Catatan pair: kolaborasi Bakul95 + bilungka.
+
